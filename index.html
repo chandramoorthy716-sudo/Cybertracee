@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CyberTrace 2026 | S.A. Engineering College</title>
+<meta name="description" content="CyberTrace 2026 - Investigate, Analyze, Solve. Cyber security event by the Department of CSE (Cyber Security), S.A. Engineering College. 28 December 2026.">
+<meta name="theme-color" content="#02050B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2302050B'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial' font-weight='900' text-anchor='middle' fill='%2300E5FF'%3ECT%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-intro">
+<a class="skip" href="#register-form">Skip to registration form</a>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="sweep" aria-hidden="true"></div>
+<div class="flash" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<!-- ============ CINEMATIC INTRO ============ -->
+<section id="intro" aria-label="CyberTrace 2026">
+  <span class="bracket tl" aria-hidden="true"></span><span class="bracket tr" aria-hidden="true"></span>
+  <span class="bracket bl" aria-hidden="true"></span><span class="bracket br" aria-hidden="true"></span>
+  <div class="intro-core">
+    <h1 class="title" id="title" data-text="CYBERTRACE" aria-label="CyberTrace">
+      <span class="t-cyber" aria-hidden="true">CYBER</span><span class="t-trace" aria-hidden="true">TRACE</span>
+    </h1>
+    <div class="beam" aria-hidden="true"></div>
+    <p class="tagline" id="tagline">INVESTIGATE <i>•</i> ANALYZE <i>•</i> SOLVE</p>
+    <button type="button" class="cta" id="ctaBtn" tabindex="-1">
+      <span class="cta-inner">[ CLICK TO REGISTER ]</span>
+    </button>
+  </div>
+</section>
+
+<!-- ============ REGISTRATION ============ -->
+<main id="register" hidden>
+  <header class="reg-head">
+    <p class="org">S.A. ENGINEERING COLLEGE <span>•</span> DEPARTMENT OF CSE (CYBER SECURITY)</p>
+    <h2 class="reg-title glitch-s" data-text="CYBERTRACE 2026">CYBERTRACE 2026</h2>
+    <p class="reg-sub">TEAM REGISTRATION</p>
+    <p class="tagline-s">INVESTIGATE <i>•</i> ANALYZE <i>•</i> SOLVE</p>
+  </header>
+
+  <div class="layout">
+    <aside class="panel info" aria-label="Event details">
+      <h3 class="panel-t">// CASE FILE</h3>
+      <dl class="facts">
+        <div><dt>Date</dt><dd>28 December 2026</dd></div>
+        <div><dt>Timing</dt><dd>8:30 AM to 4:00 PM</dd></div>
+        <div><dt>Venue</dt><dd>ECE Seminar Hall</dd></div>
+        <div><dt>Team size</dt><dd>2 Members</dd></div>
+        <div><dt>Fee</dt><dd>₹250 per head</dd></div>
+      </dl>
+      <h3 class="panel-t">// REWARDS</h3>
+      <ul class="prizes">
+        <li><b>1st</b><span>₹2,000</span></li>
+        <li><b>2nd</b><span>₹1,000</span></li>
+        <li><b>3rd</b><span>Momentum</span></li>
+      </ul>
+      <h3 class="panel-t">// COORDINATORS</h3>
+      <ul class="coord">
+        <li><b>Convenor</b>Dr. Nalini M, HOD - (Cyber Security)</li>
+        <li><b>Overall Coordinator</b>Mr. Aravinth kumar R, Assistant professor - (Cyber Security)</li>
+        <li><b>Event Staff Coordinator</b>Ms. Shanmugapriya C, Assistant professor - (Cyber Security)</li>
+        <li><b>Student Coordinators</b>Tharun R, Girish B, Chandra moorthy A, Rajadurai M</li>
+      </ul>
+    </aside>
+
+    <section class="panel formpanel" id="formSection">
+      <form id="register-form" novalidate autocomplete="off">
+        <div class="alert" id="formAlert" role="alert" hidden></div>
+
+        <fieldset>
+          <legend>Team details</legend>
+          <div class="field">
+            <label for="teamName">Team Name <em>(optional)</em></label>
+            <input id="teamName" name="teamName" type="text" maxlength="50" autocomplete="off">
+            <small class="err" id="err-teamName"></small>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Team member 1</legend>
+          <div class="row">
+            <div class="field">
+              <label for="member1Name">Full Name <b>*</b></label>
+              <input id="member1Name" name="member1Name" type="text" maxlength="60" autocomplete="name" required>
+              <small class="err" id="err-member1Name"></small>
+            </div>
+            <div class="field">
+              <span class="lbl" id="g1l">Gender <b>*</b></span>
+              <div class="seg" role="radiogroup" aria-labelledby="g1l">
+                <label><input type="radio" name="member1Gender" value="Male"><span>Male</span></label>
+                <label><input type="radio" name="member1Gender" value="Female"><span>Female</span></label>
+              </div>
+              <small class="err" id="err-member1Gender"></small>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Team member 2</legend>
+          <div class="row">
+            <div class="field">
+              <label for="member2Name">Full Name <b>*</b></label>
+              <input id="member2Name" name="member2Name" type="text" maxlength="60" autocomplete="off" required>
+              <small class="err" id="err-member2Name"></small>
+            </div>
+            <div class="field">
+              <span class="lbl" id="g2l">Gender <b>*</b></span>
+              <div class="seg" role="radiogroup" aria-labelledby="g2l">
+                <label><input type="radio" name="member2Gender" value="Male"><span>Male</span></label>
+                <label><input type="radio" name="member2Gender" value="Female"><span>Female</span></label>
+              </div>
+              <small class="err" id="err-member2Gender"></small>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Contact details</legend>
+          <div class="row">
+            <div class="field">
+              <label for="phone">Contact Phone Number <b>*</b></label>
+              <input id="phone" name="phone" type="tel" inputmode="numeric" maxlength="16" placeholder="10-digit mobile number" autocomplete="tel" required>
+              <small class="err" id="err-phone"></small>
+            </div>
+            <div class="field">
+              <label for="college">College Name <b>*</b></label>
+              <input id="college" name="college" type="text" maxlength="100" autocomplete="organization" required>
+              <small class="err" id="err-college"></small>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="summary" aria-label="Registration summary">
+          <div><span>Team size</span><b>2 Members</b></div>
+          <div><span>Fee</span><b>₹250 × 2</b></div>
+          <div class="tot"><span>Total registration fee</span><b>₹500 per team</b></div>
+          <div><span>Date</span><b>28 Dec 2026</b></div>
+          <div><span>Venue</span><b>ECE Seminar Hall</b></div>
+        </div>
+
+        <div class="check">
+          <label><input type="checkbox" id="confirm" name="confirm"><span>I confirm that the information provided above is correct.</span></label>
+          <small class="err" id="err-confirm"></small>
+        </div>
+
+        <button type="submit" class="submit" id="submitBtn">
+          <span class="lbl-idle">[ COMPLETE REGISTRATION ]</span>
+          <span class="lbl-load"><i class="spin" aria-hidden="true"></i> TRANSMITTING…</span>
+        </button>
+      </form>
+
+      <div class="success" id="success" hidden tabindex="-1">
+        <div class="tick" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M14 27l8 8 16-17"/></svg></div>
+        <h3 class="ok-title">REGISTRATION SUCCESSFUL!</h3>
+        <p class="ok-id-l">Your Registration ID</p>
+        <p class="ok-id" id="okId"></p>
+        <dl class="ok-grid" id="okGrid"></dl>
+        <p class="ok-note">Please save your Registration ID. Event: 28 December 2026, 8:30 AM to 4:00 PM, ECE Seminar Hall.</p>
+        <div class="ok-actions">
+          <button type="button" class="ghost" id="copyBtn">Copy ID</button>
+          <button type="button" class="ghost" id="printBtn">Print</button>
+        </div>
+      </div>
+    </section>
+  </div>
+  <footer class="foot">© 2026 S.A. Engineering College • Department of CSE (Cyber Security)</footer>
+</main>
+
+<noscript><p class="nojs">JavaScript is required to use this website.</p></noscript>
+<script src="js/script.js"></script>
+</body>
+</html>

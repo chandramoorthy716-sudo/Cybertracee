@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>CyberTrace 2026 | Admin</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+<div class="grid-bg" aria-hidden="true"></div>
+<main class="admin-wrap">
+  <h1 class="admin-h">CYBERTRACE 2026 <span>// ADMIN</span></h1>
+
+  <section class="panel login" id="loginBox">
+    <h2 class="panel-t">// RESTRICTED ACCESS</h2>
+    <form id="loginForm" autocomplete="off">
+      <div class="alert" id="loginErr" role="alert" hidden></div>
+      <div class="field"><label for="u">Username</label><input id="u" type="text" autocomplete="username" required></div>
+      <div class="field"><label for="p">Password</label><input id="p" type="password" autocomplete="current-password" required></div>
+      <button class="submit" type="submit"><span class="lbl-idle">[ LOGIN ]</span></button>
+    </form>
+  </section>
+
+  <section id="dash" hidden>
+    <div class="bar">
+      <div class="stat"><span>Total teams</span><b id="sTotal">0</b></div>
+      <div class="stat"><span>Showing</span><b id="sShown">0</b></div>
+      <input id="q" type="search" placeholder="Search college name or Registration ID" aria-label="Search registrations">
+      <button class="ghost" id="dl" type="button">Download Excel</button>
+      <button class="ghost" id="refresh" type="button">Refresh</button>
+      <button class="ghost" id="logout" type="button">Logout</button>
+    </div>
+    <div class="alert" id="dashErr" role="alert" hidden></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Registration ID</th><th>Date / Time</th><th>Team</th><th>Member 1</th><th>Member 2</th><th>Phone</th><th>College</th><th>Total fee</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<script src="js/admin.js"></script>
+</body>
+</html>
